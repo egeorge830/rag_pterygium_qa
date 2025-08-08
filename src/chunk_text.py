@@ -6,7 +6,6 @@ from src.config import CONFIG
 https://python.langchain.com/docs/concepts/text_splitters/
 """
 
-
 def load_text_from_file(file_path: Path):
     with open(file_path, "r", encoding="utf-8") as f:
         data = f.read()

@@ -42,7 +42,6 @@ def get_sections(soup: BeautifulSoup, section_tag: str = SECTION_TAG) -> dict[st
         for h in headings:
             if h.get_text(strip=True) == title:
                 parts.append(str(h))
-                # Collect siblings until the next same-level heading
                 for sib in h.find_next_siblings():
                     if sib.name == section_tag:
                         break
