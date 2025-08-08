@@ -6,7 +6,6 @@ from pathlib import Path
 from textwrap import dedent
 from src.config import CONFIG
 
-# Load environment variables from an.env file if it exists
 load_dotenv(find_dotenv())
 OPENAI_API_KEY = os.getenv("OPENAI_API_KEY")
 
