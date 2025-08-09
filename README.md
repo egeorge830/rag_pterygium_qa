@@ -51,6 +51,7 @@ Run chroma_db_store.py to create the vector database.
 When this script runs, it automatically creates the chroma and chroma_store folders, splits the selected Markdown file into chunks, generates embeddings, and saves them along with metadata into the local Chroma database.
 
 When finished, embedding output can be seen in the console, and the chroma_store folder will contain .bin files and chroma.sqlite3.
+
 6. Ask Questions
 
 To query the system, run user_query.py after the relevant system prompts were added.
