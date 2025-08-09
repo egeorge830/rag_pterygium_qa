@@ -1,4 +1,4 @@
-Pterygium Q&A Assistant with Retrieval-Augmented Generation (RAG)
+## Retreival-Augmented Generation for Accurate Patient Information on Pterygium - Setup instructions
 
 This application answers patient-style questions about pterygium - also known as “surfer’s eye” - using a self-contained, clinically reviewed knowledge base.
 All information comes from the Cleveland Clinic health library. 
