@@ -4,16 +4,16 @@ This application answers patient-style questions about pterygium - also known as
 All information comes from the Cleveland Clinic health library. 
 1. Open the Project
 
-Start by opening the folder in PyCharm. You can create a new Pure Python project or open the existing SU25_Week_11_DEMO folder directly. PyCharm will set up a virtual environment automatically.
+Start by opening the folder in PyCharm. Create a new Pure Python project named SU25_Week_11 . PyCharm will set up a virtual environment automatically.
 Check that the interpreter is correct by navigating to File -> Settings -> Project: SU25_Week_11-> Python Interpreter and confirming it points to .venv or your intended environment.
 
 2. Install the Requirements
 
-With the environment active, open a terminal in PyCharm and install the required packages:
-
-pip install requests beautifulsoup4 markitdown chromadb python-dotenv openai tiktoken
-
-These will be installed into the project’s virtual environment.
+With the virtual environment active, open a terminal in PyCharm and install all required packages from the requirements.txt file by running:
+````
+pip install -r requirements.txt
+````
+This will install every required libraries listed in the file directly into your project’s virtual environment.
 3. Add the API Key
 
 In the root of the src folder, create a file named .env containing:
@@ -23,10 +23,11 @@ OPENAI_API_KEY=your_api_key_here
 The key will be loaded automatically by python-dotenv. Do not commit and push this file.
 4. Scrape and Prepare the Knowledge Base
 
-Run scrape_site.py to fetch and clean the Cleveland Clinic pterygium page.
-Right-click scrape_site.py - Run 'scrape_site'.
+Initially, a Python file named scrape_site.py was created, which uses the required libraries to scrape the Cleveland Clinic pterygium page and clean the content.
+To run it, right-click scrape_site.py and select Run 'scrape_site'.
 
-The script removes navigation bars, ads, and policy notices, fixes special character issues, converts the content to Markdown, and saves each major section as a separate .md file in src/data/:
+The script downloads the article, removes non-article elements such as menus, advertisements, and policy text, fixes any special character or encoding issues, and then converts the cleaned content into Markdown format. Each major section is saved as a separate .md file in the data folder.
+
 
 ```
     overview.md
@@ -44,7 +45,7 @@ The script removes navigation bars, ads, and policy notices, fixes special chara
 
 5. Generate and Store Embeddings
 
-Run src/chroma_db_store.py to create the vector database.
+Run chroma_db_store.py to create the vector database.
 When this script runs, it automatically creates the chroma and chroma_store folders, splits the selected Markdown file into chunks, generates embeddings, and saves them along with metadata into the local Chroma database.
 
 When finished, embedding output can be seen in the console, and the chroma_store folder will contain .bin files and chroma.sqlite3.
