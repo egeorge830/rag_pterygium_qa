@@ -66,7 +66,7 @@ Answer: Long-term exposure to ultraviolet (UV) light can cause pterygium. Wearin
 
 7. Keep Private and Generated Files Out of Git
 
-Use a .gitignore file in the src folder to make sure sensitive files and large generated data are never pushed to GitHub. This includes your API key and the entire Chroma database folder.
+Used a .gitignore file in the src folder to make sure sensitive files and large generated data are never pushed to GitHub. This includes the API key and the entire Chroma database folder.
 
 8. Commit and Push
 
