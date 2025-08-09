@@ -14,6 +14,7 @@ With the virtual environment active, open a terminal in PyCharm and install all 
 pip install -r requirements.txt
 ````
 This will install every required libraries listed in the file directly into your project’s virtual environment.
+
 3. Add the API Key
 
 In the root of the src folder, create a file named .env containing:
@@ -21,6 +22,7 @@ In the root of the src folder, create a file named .env containing:
 OPENAI_API_KEY=your_api_key_here
 
 The key will be loaded automatically by python-dotenv. Do not commit and push this file.
+
 4. Scrape and Prepare the Knowledge Base
 
 Initially, a Python file named scrape_site.py was created, which uses the required libraries to scrape the Cleveland Clinic pterygium page and clean the content.
