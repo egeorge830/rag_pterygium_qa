@@ -5,7 +5,7 @@ All information comes from the Cleveland Clinic health library.
 1. Open the Project
 
 Start by opening the folder in PyCharm. Create a new Pure Python project named SU25_Week_11 . PyCharm will set up a virtual environment automatically.
-Check that the interpreter is correct by navigating to File -> Settings -> Project: SU25_Week_11-> Python Interpreter and confirming it points to .venv or your intended environment.
+Check that the interpreter is correct by navigating to File -> Settings -> Project: SU25_Week_11-> Python Interpreter and confirming it points to .venv or the intended environment.
 
 2. Install the Requirements
 
@@ -13,7 +13,7 @@ With the virtual environment active, open a terminal in PyCharm and install all 
 ````
 pip install -r requirements.txt
 ````
-This will install every required libraries listed in the file directly into your project’s virtual environment.
+This will install every required libraries listed in the file directly into the project’s virtual environment.
 
 3. Add the API Key
 
