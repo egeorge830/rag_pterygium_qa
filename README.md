@@ -1,3 +1,5 @@
+Academic project developed during the M.S. in Health Informatics program at Indiana University.
+
 ## Retreival-Augmented Generation for Accurate Patient Information on Pterygium - Setup instructions
 
 This application answers patient-style questions about pterygium - also known as “surfer’s eye” - using a self-contained, clinically reviewed knowledge base.
